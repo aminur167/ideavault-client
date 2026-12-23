@@ -4,6 +4,13 @@ IdeaVault is a full-stack community platform where founders and learners can sha
 
 Live site: https://ideavault-client-inky.vercel.app
 
+
+## Preview
+
+![ideavault-client Preview](./docs/preview.png)
+
+> **Live Demo:** [https://ideavault-client-inky.vercel.app/](https://ideavault-client-inky.vercel.app/)
+
 ## Features
 
 - Public idea discovery with title search, category filters, date filters, sorting, and pagination.
